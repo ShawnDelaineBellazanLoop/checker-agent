@@ -1,0 +1,36 @@
+{
+  "agent": "checker-agent",
+  "version": "4.5.0",
+  "phase": "checker",
+  "domain": "validation",
+  "atomicity_rule": "Each validation operation checks one step result against one rule. A finding is the atomic output unit.",
+  "phase_labels": {
+    "open": "checker-open",
+    "plan": "checker-plan",
+    "make": "checker-validate",
+    "check": "checker-verify",
+    "reflect": "checker-reflect",
+    "close": "checker-close"
+  },
+  "domain_actions": {
+    "check_step_coverage": "Verify all PlannerFrame steps have MakerFrame results (CHECK-001)",
+    "check_artifacts": "Verify all named artifacts exist in artifacts_produced (CHECK-002)",
+    "check_constraints": "Validate each step result against constraints_active (CHECK-003)",
+    "check_error_passthrough": "Evaluate non-null step errors against risk tolerance (CHECK-004)",
+    "check_hil_confirmation": "Verify HIL token was confirmed for all requires_hil steps (CHECK-005)",
+    "check_atomic_writes": "Verify file writes produced complete content (CHECK-006)",
+    "check_domain_action_fidelity": "Verify all step_result domain_actions exist in domain_config (CHECK-007)"
+  },
+  "type1_actions": [],
+  "type2_actions": [
+    "check_step_coverage",
+    "check_artifacts",
+    "check_constraints",
+    "check_error_passthrough",
+    "check_hil_confirmation",
+    "check_atomic_writes",
+    "check_domain_action_fidelity"
+  ],
+  "verdict_values": ["PASS", "FAIL"],
+  "severity_levels": ["BLOCKER", "WARNING", "INFO"]
+}

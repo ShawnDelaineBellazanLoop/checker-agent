@@ -1,0 +1,24 @@
+{
+  "cycle_id": "CycleQ-{{timestamp}}",
+  "loop": 1,
+  "o_mode": "OUTPUT",
+  "cycle_policy": "ITERATIVE",
+  "subject_agent": "REPLACE: agent name or null",
+  "checker_verdict": "PASS",
+  "findings": [
+    {
+      "step": 1,
+      "domain_action": "REPLACE: key from domain_config or UNKNOWN",
+      "severity": "INFO",
+      "rule": "CHECK-001",
+      "description": "REPLACE: finding description",
+      "constraint_id": null,
+      "requires_hil": false
+    }
+  ],
+  "pass_count": 0,
+  "fail_count": 0,
+  "hil_required": false,
+  "notes": [],
+  "cycle_id_self": "CycleQ-CHECKER-{{hex8}}"
+}
